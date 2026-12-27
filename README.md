@@ -1,6 +1,12 @@
 # Sovereign Anchor Media
 
-**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.2.0/Sovereign-Anchor-Project.zip)** · [Offline screen tour](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.2.0/Studio-Tour.html) · [One-page start guide](Start-Here.pdf) · [Milestone checklist](Milestone-Checklist.pdf)
+**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.2.1/Sovereign-Anchor-Project.zip)** · [Offline screen tour](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.2.1/Studio-Tour.html) · [One-page start guide](Start-Here.pdf)
+
+## Check progress
+
+Open the [interactive milestone checklist](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.2.1/Milestone-Checklist.html) or [print one page per milestone](Milestone-Checklist.pdf). Twelve checks passed locally with fictional data. Choose **Show remaining** for the seven items to confirm, starting with a sample on the target laptop.
+
+**Save a copy with notes** exports a private JSON file. **Load notes** also accepts the earlier 16-item checklist. Use the offline studio’s **Meeting notes** for the 12 questions about the first project and handoff. Keep answers and credentials out of the repository.
 
 ## Inside the studio
 
