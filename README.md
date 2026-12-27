@@ -1,6 +1,6 @@
 # Sovereign Anchor Media
 
-**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.1.0/Sovereign-Anchor-Project.zip)** · [One-page start guide](Start-Here.pdf) · [Milestone checklist](Milestone-Checklist.pdf)
+**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.2.0/Sovereign-Anchor-Project.zip)** · [Offline screen tour](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.2.0/Studio-Tour.html) · [One-page start guide](Start-Here.pdf) · [Milestone checklist](Milestone-Checklist.pdf)
 
 ## Inside the studio
 
@@ -20,6 +20,14 @@ Choose a story, pick a shot and edit the brief. The new illustrated library incl
 
 [Windows commands](Windows.md) · [Creative guide](Creative-guide.md) · [SHA-256 checksum](SHA256SUMS.txt)
 
+## Story continuity
+
+Type a scene and the app picks out details as you write. **Pin** a line to keep it through rewrites. **Fixed facts** is optional. **Review combined notes** shows the text that goes with the full brief.
+
+![A pinned green coat stays in the story as the scene changes](Story-Continuity.png)
+
+Use **Load notes** for a one-time import from Novelcrafter. In supported browsers, **Follow files** watches selected local exports while you edit. Export again to the same text or Markdown files to include your latest changes. Saved projects keep the text only. Reconnect files after reopening.
+
 ## Quick ways to work
 
 - Press **Ctrl + K** to jump to a story, run or tool. Search the Runs screen by title, status or run ID.
@@ -35,6 +43,6 @@ The main console runs on this computer at [127.0.0.1 on port 15891](http://127.0
 
 ## Verification
 
-The extracted release passed 101 core tests, 200 layout checks and separate Windows, Docker and Edge walkthroughs with fictional data. The target laptop, paid providers, hosted webhook, final storage and live campaigns still need account-specific decisions and verification. Windows 10 Home is outside the Windows 10 editions in [Docker's current requirements](https://docs.docker.com/desktop/setup/install/windows-install/).
+The extracted release passed 106 core tests, 220 layout checks and separate Windows, Docker and Edge walkthroughs with fictional data. The target laptop, paid providers, hosted webhook, final storage and live campaigns still need account-specific decisions and verification. Windows 10 Home is outside the Windows 10 editions in [Docker's current requirements](https://docs.docker.com/desktop/setup/install/windows-install/).
 
 Keep the repository private. Never commit credentials, exported customer files, local databases or project backups.

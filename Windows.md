@@ -163,7 +163,7 @@ Start-Process 'https://openrouter.ai/activity'
 
 **Open Novelcrafter**
 
-Export the Codex. Import the selected text or Markdown notes into a new brief.
+Extract a Codex export. Under Story continuity, load selected text files once or follow local file updates.
 
 ```powershell
 Start-Process 'https://app.novelcrafter.com/'

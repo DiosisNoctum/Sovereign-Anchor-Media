@@ -6,6 +6,16 @@ Select the expand button to see a sketch at full size. The arrow keys move throu
 
 **Ctrl+K** searches screens, ideas and recent runs. In **Runs**, filter by stage, output or title to find an earlier version.
 
+## Keep a detail across shots
+
+Try this brief in **New brief** or **Edit brief**.
+
+> Imani wears a green coat. The last ferry leaves at dusk. The brass key never leaves her right hand. End on the locked gate.
+
+**Story continuity** highlights the details as you type. Pin the coat and the key, then rewrite the brief for the next shot. Those two lines stay in **Fixed facts**. Remove one when it no longer applies. Changes to the scene refresh the remaining cues automatically. Check **Review combined notes** before saving the new version.
+
+The original sample and each illustrated shot already have starter facts. Choose **Keep these facts** before rewriting if you want the same cast and setting. For a different story, change the brief and the untouched example facts drop away.
+
 ## Try a ready-made example
 
 Open **Brand films → First Loaf → The reveal**. Select **Use shot 2 for a still**. The editor fills the title, brief and notes, including the other shots as context. Replace the bakery, signature score and light with details from the actual project. A fresh board opens without a CRM link or an approval.
@@ -18,7 +28,7 @@ For the video, begin from the approved still. Let the peel come forward once, ke
 
 ## Prompt workshop
 
-**Sharpen** keeps the task small and makes the outcome observable. It works from the actual brief and Codex, identifies one change, and asks for a physically legible action. **Reframe** translates the idea into story and camera language. Open **Choose shot directions** to add up to three specific requests. Remove a direction using the × next to its name. The local guide explains ten terms with links and examples. Keep the terms that help the shot.
+**Sharpen** keeps the task small and makes the outcome observable. It works from the actual brief and story continuity notes, identifies one change, and asks for a physically legible action. **Reframe** translates the idea into story and camera language. Open **Choose shot directions** to add up to three specific requests. Remove a direction using the × next to its name. The local guide explains ten terms with links and examples. Keep the terms that help the shot.
 
 Both tools default on for new studio briefs. Switch either off to compare the outgoing instructions. They add wording inside the existing three writing requests. The tools add no separate model request. Longer instructions can cost more tokens. The preview shows the instructions and original text. Later steps receive the preceding structured output when it exists. The final media request uses the visible prompt you approve.
 
@@ -36,7 +46,7 @@ Both tools default on for new studio briefs. Switch either off to compare the ou
 
 Open **Sovereign-Anchor-Demo.html** and choose a story under **Storyboard ideas**. **Create editable storyboard** adds a new project. Use the arrows below the player to select a shot. In **Edit shot**, choose **Use my still** or **Original sketch**. The storyboard ZIP includes the visible frames. The editable JSON lets you reopen the project under **Projects → Import JSON**.
 
-To work in the production console, choose **Settings → Save brief JSON** in the offline storyboard. Open **New brief → Import JSON** in the console. This transfers the brief and Codex text only. Check your prompts, references and event link before submitting.
+To work in the production console, choose **Settings → Save brief JSON** in the offline storyboard. Open **New brief → Import JSON** in the console. This keeps your brief, automatic cues and fixed facts editable. Followed files reopen as a snapshot. Check your prompts, references and event link before submitting.
 
 ## Estimate paid attempts
 
