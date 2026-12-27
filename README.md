@@ -1,6 +1,12 @@
 # Sovereign Anchor Media
 
-**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.0.0/Sovereign-Anchor-Project.zip)** · [One-page start guide](Start-Here.pdf) · [Milestone checklist](Milestone-Checklist.pdf)
+**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.1.0/Sovereign-Anchor-Project.zip)** · [One-page start guide](Start-Here.pdf) · [Milestone checklist](Milestone-Checklist.pdf)
+
+## Inside the studio
+
+Choose a story, pick a shot and edit the brief. The new illustrated library includes 20 stories with three original planning sketches each. The sketches stay separate from the approved reference and the media sent for generation.
+
+![The Last Ferry in Storyboard ideas with three illustrated shots and buttons to create a still or a video](Storyboard-Ideas.png)
 
 ## First day
 
@@ -14,6 +20,13 @@
 
 [Windows commands](Windows.md) · [Creative guide](Creative-guide.md) · [SHA-256 checksum](SHA256SUMS.txt)
 
+## Quick ways to work
+
+- Press **Ctrl + K** to jump to a story, run or tool. Search the Runs screen by title, status or run ID.
+- In **Prompt workshop**, choose up to three shot directions. Preview the instructions before running the writing steps.
+- In **Compare clips**, play two versions together, hide their names and save timecoded notes. Review identity, anatomy, motion and the background before accepting a result.
+- In the **offline studio**, use the shot count for a first cost estimate. Adjust the rates and retry counts to match the work you plan to make. Estimates do not reserve credits.
+
 ## What ships
 
 The Windows project ZIP includes the editable source, both studio views, n8n JSON exports, Docker Compose files, tests, launchers and a recovery guide. It starts in rehearsal. Private accounts, API keys, real customer records, local backups and paid outputs are excluded.
@@ -22,6 +35,6 @@ The main console runs on this computer at [127.0.0.1 on port 15891](http://127.0
 
 ## Verification
 
-The extracted release passed 99 automated checks and separate Windows, Docker and Edge walkthroughs with fictional data. The target laptop, paid providers, hosted webhook, final storage and live campaigns still need account-specific decisions and verification. Windows 10 Home is outside the Windows 10 editions in [Docker's current requirements](https://docs.docker.com/desktop/setup/install/windows-install/).
+The extracted release passed 101 core tests, 200 layout checks and separate Windows, Docker and Edge walkthroughs with fictional data. The target laptop, paid providers, hosted webhook, final storage and live campaigns still need account-specific decisions and verification. Windows 10 Home is outside the Windows 10 editions in [Docker's current requirements](https://docs.docker.com/desktop/setup/install/windows-install/).
 
 Keep the repository private. Never commit credentials, exported customer files, local databases or project backups.
