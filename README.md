@@ -1,6 +1,6 @@
 # Sovereign Anchor Media
 
-**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/raw/refs/heads/main/Sovereign-Anchor-Project.zip)** · [One-page start guide](Start-Here.pdf) · [Milestone checklist](Milestone-Checklist.pdf)
+**[Download the complete Windows project](https://github.com/DiosisNoctum/Sovereign-Anchor-Media/releases/download/v1.0.0/Sovereign-Anchor-Project.zip)** · [One-page start guide](Start-Here.pdf) · [Milestone checklist](Milestone-Checklist.pdf)
 
 ## First day
 
